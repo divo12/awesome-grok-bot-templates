@@ -157,7 +157,7 @@ export function renderReadme(catalog) {
     "",
     "### Are Grok Bot templates safe?",
     "",
-    "They are third-party. SpaceXAI does not verify them. Read the preview, connect the smallest useful permissions, and keep sends, purchases, and deletes behind approval.",
+    "They are third-party. SpaceXAI does not verify them. Read the preview, connect the smallest useful permissions, and keep sends, purchases, and deletes behind approval. To see a template's safety score and the reasons for it before you add it, look it up on [GBotRanked](https://gbotranked.com), which safety-scores public Grok Bot templates and plugins. Disclosure: GBotRanked is run by @bugatsinho, who added this line.",
     "",
     "### What is the difference between a Grok Bot template and a prompt?",
     "",
