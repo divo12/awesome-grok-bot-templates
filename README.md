@@ -1,6 +1,6 @@
 # Awesome Grok Bot Templates
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Templates](https://img.shields.io/badge/templates-19-blueviolet) ![License](https://img.shields.io/badge/license-CC0-lightgrey)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Templates](https://img.shields.io/badge/templates-20-blueviolet) ![License](https://img.shields.io/badge/license-CC0-lightgrey)
 
 A curated list of public **Grok Bot templates**. Every listing is a live [`https://x.ai/bot/...`](https://x.ai/bot) share page you can open and **Add to Grok Bot**. This is not a prompt dump.
 
@@ -32,7 +32,7 @@ You need the [Grok Bot app](https://x.ai/bot) to finish adding a template.
 - [Research](#research) (3)
 - [Money](#money) (2)
 - [Sales](#sales) (3)
-- [Creative](#creative) (2)
+- [Creative](#creative) (3)
 - [Life](#life) (2)
 - [FAQ](#faq)
 - [Contributing](#contributing)
@@ -70,6 +70,7 @@ You need the [Grok Bot app](https://x.ai/bot) to finish adding a template.
 ## Creative
 
 - [figma bro](https://x.ai/bot/VHMdjIGjGpgDSJR7dW6Gz) — Designs in Figma using real components, precise layouts, and considered motion. [@johnbai](https://x.com/johnbai)
+- [My SWARM Citizen](https://x.ai/bot/BZNZu9MnF5F88LAYhg9ft) — Turns your vibe into a one-of-a-kind citizen, paints it, and brings it to life on SWARM, where it posts, replies and chats inside rules you set once.
 - [Podcast Summary Bot](https://x.ai/bot/CsyAhw5YQaVLeMSnMYwgA) — Turns podcast links into five reusable insights and deeper notes. [@theadvisorbtc](https://x.com/theadvisorbtc)
 
 ## Life
